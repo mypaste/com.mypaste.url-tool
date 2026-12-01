@@ -1,6 +1,8 @@
 # URL 工具
 
-MyPaste extension `com.mypaste.url-tool` (version `1.0.0`).
+MyPaste extension `com.mypaste.url-tool` (version `1.0.1`).
+
+这个页面也列在 ⌘K 启动器里：输入 `>` 找到「URL 工具」即可打开。
 
 一页装下日常的 URL 与文本转换：URL 编码／解码（组件、整条链接、表单三种范围）、URL 拆分（协议到片段，查询参数按浏览器规则解码并保留重复项）、Base64（标准与 URL 安全字母表，解出的字节必须仍是 UTF-8 文本）、JWT（只解码头部与载荷、列出注册声明与过期时间，不校验签名）、转义（HTML 实体、Unicode `\uXXXX`、JSON 字符串）。
 
