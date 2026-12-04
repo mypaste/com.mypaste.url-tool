@@ -32,6 +32,12 @@ bun run test
 
 The generated `panel.html` is intentionally ignored; edit `src/panel.html` and `src/main.ts` instead.
 
+## 致谢
+
+编解码与解析按公开标准实现：WHATWG URL Standard https://url.spec.whatwg.org/ 、Base64 的 RFC 4648 https://www.rfc-editor.org/rfc/rfc4648 、JWT 的 RFC 7519 https://www.rfc-editor.org/rfc/rfc7519 、JSON 的 RFC 8259 https://www.rfc-editor.org/rfc/rfc8259 。本扩展没有引入第三方代码。
+
+窗口、主题与剪贴板由 MyPaste 宿主提供：https://github.com/mypaste 。
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
